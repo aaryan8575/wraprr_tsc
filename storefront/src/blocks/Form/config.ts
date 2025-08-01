@@ -1,0 +1,74 @@
+import type { Block } from "payload"
+
+import {
+  FixedToolbarFeature,
+  HeadingFeature,
+  InlineToolbarFeature,
+  lexicalEditor,
+} from "@payloadcms/richtext-lexical"
+import {
+  TextColorFeature,
+  TextFontFamilyFeature,
+  TextSizeFeature,
+} from "payload-lexical-typography"
+
+export const FormBlock: Block = {
+  slug: "formBlock",
+  interfaceName: "FormBlock",
+  fields: [
+    {
+      name: "form",
+      type: "relationship",
+      relationTo: "forms",
+      required: true,
+    },
+    {
+      name: "enableIntro",
+      type: "checkbox",
+      label: "Enable Intro Content",
+    },
+    {
+      name: "introContent",
+      type: "richText",
+      admin: {
+        condition: (_, { enableIntro }) => Boolean(enableIntro),
+      },
+      editor: lexicalEditor({
+        features: ({ rootFeatures }) => {
+          return [
+            ...rootFeatures,
+            HeadingFeature({
+              enabledHeadingSizes: ["h1", "h2", "h3", "h4"],
+            }),
+            TextFontFamilyFeature({
+              fontFamilies: [
+                {
+                  value: "Caslon",
+                  label: "Caslon",
+                },
+                {
+                  value: "DM Sans",
+                  label: "DM Sans",
+                },
+              ],
+            }),
+            FixedToolbarFeature(),
+            InlineToolbarFeature(),
+            TextSizeFeature(),
+            TextColorFeature({
+              colors: ["#FE5E1A", "#0A0A0A", "#FF0000", "#3B3B3B", "#4CAE47"],
+            }),
+          ]
+        },
+      }),
+      label: "Intro Content",
+    },
+  ],
+  graphQL: {
+    singularName: "FormBlock",
+  },
+  labels: {
+    plural: "Form Blocks",
+    singular: "Form Block",
+  },
+}

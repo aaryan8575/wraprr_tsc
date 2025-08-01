@@ -1,0 +1,9 @@
+<svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.5" y="0.5" width="23" height="15" stroke="black" stroke-opacity="0.4"/>
+<line x1="23" y1="3.5" x2="1" y2="3.5" stroke="black" stroke-opacity="0.4"/>
+<line x1="23" y1="13.5" x2="8" y2="13.5" stroke="black" stroke-opacity="0.4"/>
+<line x1="23" y1="11.5" x2="11" y2="11.5" stroke="black" stroke-opacity="0.4"/>
+<path d="M2 8.63L2.84 7.31L2 6H2.46L3.11 7.045L3.765 6H4.22L3.38 7.31L4.22 8.63H3.765L3.11 7.56L2.465 8.63H2Z" fill="black" fill-opacity="0.4"/>
+<path d="M4.45605 8.63L5.29605 7.31L4.45605 6H4.91605L5.56605 7.045L6.22105 6H6.67605L5.83605 7.31L6.67605 8.63H6.22105L5.56605 7.56L4.92105 8.63H4.45605Z" fill="black" fill-opacity="0.4"/>
+<path d="M6.91211 8.63L7.75211 7.31L6.91211 6H7.37211L8.02211 7.045L8.67711 6H9.13211L8.29211 7.31L9.13211 8.63H8.67711L8.02211 7.56L7.37711 8.63H6.91211Z" fill="black" fill-opacity="0.4"/>
+</svg>

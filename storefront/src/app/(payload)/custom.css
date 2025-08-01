@@ -1,0 +1,6 @@
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+.table {
+  width: 100%;
+}
